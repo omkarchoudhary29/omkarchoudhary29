@@ -16,7 +16,7 @@
 <a href="https://www.linkedin.com/in/omkar-choudhary-788879315/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/omkarchoudhary29"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="mailto:omkarchoudhary2904@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://leetcode.com/u/omkar_choudhary/"><img src="https://img.shields.io/badge/LeetCode-200%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Omkar Choudhary on LeetCode — 200+ problems solved" /></a>
+<a href=""><img src="https://img.shields.io/badge/LeetCode-200%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="Omkar Choudhary on LeetCode — 200+ problems solved" /></a>
 
 <br/><br/>
 
